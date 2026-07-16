@@ -9,8 +9,7 @@
 [![Made with JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-**🔗 [Live Demo](https://itsmeankita.github.io/registerx/) &nbsp;·&nbsp; 🐙 [Repository](https://github.com/Itsmeankita/registerx)**
-</div>
+**🔗 Live Demo:** [https://itsmeankita.github.io/registerx/](https://itsmeankita.github.io/registerx/) &nbsp;·&nbsp; **🐙 Repository:** [https://github.com/Itsmeankita/registerx](https://github.com/Itsmeankita/registerx)</div>
 
 ---
 
