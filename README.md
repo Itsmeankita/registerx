@@ -9,9 +9,7 @@
 [![Made with JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-**🔗 [Live Demo](#) &nbsp;·&nbsp; 🐙 [Repository](#)**
-*(replace the `#` links above with your GitHub Pages URL and repo URL once uploaded)*
-
+**🔗 [Live Demo](https://itsmeankita.github.io/registerx/) &nbsp;·&nbsp; 🐙 [Repository](https://github.com/Itsmeankita/registerx)**
 </div>
 
 ---
